@@ -37,8 +37,9 @@
 
 ### 安装
 1. 将插件文件夹 `sd-webui-Storyboard Assistant` 复制到 WebUI 的 `extensions` 目录
-2. 重启 WebUI
-3. 在顶部导航栏点击"分镜助手"标签
+2. 插件文件夹 `sd-webui-Storyboard Assistant内的ui_common剪切到 webui\modules目录的内替换
+3. 重启 WebUI
+4. 在顶部导航栏点击"分镜助手"标签
 
 ### 基本使用流程
 
