@@ -554,8 +554,8 @@ def send_to_storyboard_handler(images, index, position="end"):
     try:
         import sys
         
-        # 添加扩展目录到 Python 路径
-        extensions_dir = Path(shared.script_path) / "extensions" / "sd-webui-MultiModal" / "scripts"
+        # Add this extension's scripts directory to Python path.
+        extensions_dir = Path(__file__).resolve().parent / "scripts"
         if str(extensions_dir) not in sys.path:
             sys.path.insert(0, str(extensions_dir))
         
